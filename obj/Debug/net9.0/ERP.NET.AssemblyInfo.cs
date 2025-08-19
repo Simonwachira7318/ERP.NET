@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ERP.NET")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4f0965209f15400f6d184d33eff73489837a5230")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a94b3fd232c7ad465b58abb8bf42d1c3ae98210e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ERP.NET")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ERP.NET")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
